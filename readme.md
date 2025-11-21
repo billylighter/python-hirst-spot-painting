@@ -1,0 +1,1 @@
+Painting dots in the area by the count of the dots.
